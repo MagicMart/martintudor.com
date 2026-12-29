@@ -1,0 +1,155 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  max-width: 800px;
+  height: 100%;
+  margin: 20px auto;
+  background: #dfdbe5 url(logic.svg);
+  font-size: 10px;
+}
+
+body {
+  min-height: 100vh;
+  margin-top: 0;
+  padding: 1rem;
+  background-color: #e8e8e8;
+  color: #4a4a4a;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.1rem;
+}
+
+p {
+  font-size: 2rem;
+  line-height: 1.5;
+}
+
+/* Header */
+header {
+  margin-bottom: 2rem;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+  background: url(logo.jpg) 0 0 / 100px;
+}
+
+h1 {
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  margin: 2rem 1rem;
+  font-size: 2rem;
+}
+
+h1 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.subtitle {
+  padding: 0.5rem;
+  background-color: #662323;
+  color: #fdfaf9;
+  font-size: 0.65em;
+  transform: skew(-10deg);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav li {
+  margin: 0 0 1rem 1.5rem;
+}
+
+nav a {
+  color: inherit;
+  font-size: 2rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a[aria-current] {
+  color: red;
+}
+
+/* Project cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards li {
+  margin: 0.5rem;
+  border: 2px solid green;
+  background: #dfdbe5 url(logic.svg);
+}
+
+.cards img {
+  display: block;
+}
+
+.cards a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 4rem;
+  background-color: #e8e8e8;
+  color: #383535;
+  font-family: sans-serif;
+  text-decoration: none;
+}
+
+.cards a:hover {
+  background-color: transparent;
+}
+
+.cards h2 {
+  margin: 0;
+  padding: 0.1em 0.3em;
+  background-color: white;
+  font-size: 1.6rem;
+}
+
+/* Contact form */
+input,
+textarea {
+  width: 100%;
+  font-size: 2rem;
+}
+
+input {
+  height: 3rem;
+}
+
+button {
+  font-size: 4rem;
+}
+
+footer {
+  text-align: center;
+}
